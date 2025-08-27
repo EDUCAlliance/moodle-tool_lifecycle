@@ -1,0 +1,4 @@
+[submodule "trigger/customfieldsemester"]
+	path = trigger/customfieldsemester
+	url = https://github.com/moodle-an-hochschulen/moodle-lifecycletrigger_customfieldsemester.git
+	branch = MOODLE_401_STABLE
